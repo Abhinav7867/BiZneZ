@@ -1,0 +1,16 @@
+date,supplier,product,quantity,unit_cost
+2026-01-03,Global Supplies Co,Product Alpha,500,580
+2026-01-10,Prime Materials,Product Beta,300,820
+2026-01-20,Global Supplies Co,Product Gamma,800,280
+2026-02-05,East India Traders,Product Delta,150,1580
+2026-02-15,Prime Materials,Product Epsilon,400,490
+2026-03-01,Global Supplies Co,Product Alpha,600,590
+2026-03-12,West Coast Imports,Product Zeta,80,2650
+2026-04-01,Prime Materials,Product Beta,350,850
+2026-04-18,East India Traders,Product Gamma,700,295
+2026-05-05,Global Supplies Co,Product Alpha,550,600
+2026-05-20,West Coast Imports,Product Delta,120,1680
+2026-06-01,Prime Materials,Product Beta,400,870
+2026-06-15,East India Traders,Product Epsilon,500,510
+2026-07-01,Global Supplies Co,Product Alpha,700,610
+2026-07-10,Prime Materials,Product Gamma,900,300
