@@ -1,0 +1,173 @@
+{
+  "": {
+    "swift-dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/primary.swiftdeps"
+  },
+  "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/BiZneZApp.swift": {
+    "dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/BiZneZApp.d",
+    "object": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/BiZneZApp.swift.o",
+    "swiftmodule": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/BiZneZApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/BiZneZApp.swiftdeps",
+    "diagnostics": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/BiZneZApp.dia"
+  },
+  "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Models/BusinessAlert.swift": {
+    "dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/BusinessAlert.d",
+    "object": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/BusinessAlert.swift.o",
+    "swiftmodule": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/BusinessAlert~partial.swiftmodule",
+    "swift-dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/BusinessAlert.swiftdeps",
+    "diagnostics": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/BusinessAlert.dia"
+  },
+  "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Models/Customer.swift": {
+    "dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/Customer.d",
+    "object": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/Customer.swift.o",
+    "swiftmodule": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/Customer~partial.swiftmodule",
+    "swift-dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/Customer.swiftdeps",
+    "diagnostics": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/Customer.dia"
+  },
+  "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Models/ExpenseRecord.swift": {
+    "dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/ExpenseRecord.d",
+    "object": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/ExpenseRecord.swift.o",
+    "swiftmodule": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/ExpenseRecord~partial.swiftmodule",
+    "swift-dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/ExpenseRecord.swiftdeps",
+    "diagnostics": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/ExpenseRecord.dia"
+  },
+  "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Models/Product.swift": {
+    "dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/Product.d",
+    "object": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/Product.swift.o",
+    "swiftmodule": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/Product~partial.swiftmodule",
+    "swift-dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/Product.swiftdeps",
+    "diagnostics": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/Product.dia"
+  },
+  "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Models/PurchaseRecord.swift": {
+    "dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/PurchaseRecord.d",
+    "object": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/PurchaseRecord.swift.o",
+    "swiftmodule": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/PurchaseRecord~partial.swiftmodule",
+    "swift-dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/PurchaseRecord.swiftdeps",
+    "diagnostics": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/PurchaseRecord.dia"
+  },
+  "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Models/SaleRecord.swift": {
+    "dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/SaleRecord.d",
+    "object": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/SaleRecord.swift.o",
+    "swiftmodule": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/SaleRecord~partial.swiftmodule",
+    "swift-dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/SaleRecord.swiftdeps",
+    "diagnostics": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/SaleRecord.dia"
+  },
+  "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Services/AIAssistant.swift": {
+    "dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/AIAssistant.d",
+    "object": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/AIAssistant.swift.o",
+    "swiftmodule": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/AIAssistant~partial.swiftmodule",
+    "swift-dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/AIAssistant.swiftdeps",
+    "diagnostics": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/AIAssistant.dia"
+  },
+  "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Services/AnalyticsService.swift": {
+    "dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/AnalyticsService.d",
+    "object": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/AnalyticsService.swift.o",
+    "swiftmodule": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/AnalyticsService~partial.swiftmodule",
+    "swift-dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/AnalyticsService.swiftdeps",
+    "diagnostics": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/AnalyticsService.dia"
+  },
+  "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Services/CSVImporter.swift": {
+    "dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/CSVImporter.d",
+    "object": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/CSVImporter.swift.o",
+    "swiftmodule": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/CSVImporter~partial.swiftmodule",
+    "swift-dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/CSVImporter.swiftdeps",
+    "diagnostics": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/CSVImporter.dia"
+  },
+  "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Services/InsightsEngine.swift": {
+    "dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/InsightsEngine.d",
+    "object": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/InsightsEngine.swift.o",
+    "swiftmodule": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/InsightsEngine~partial.swiftmodule",
+    "swift-dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/InsightsEngine.swiftdeps",
+    "diagnostics": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/InsightsEngine.dia"
+  },
+  "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Services/SampleDataLoader.swift": {
+    "dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/SampleDataLoader.d",
+    "object": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/SampleDataLoader.swift.o",
+    "swiftmodule": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/SampleDataLoader~partial.swiftmodule",
+    "swift-dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/SampleDataLoader.swiftdeps",
+    "diagnostics": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/SampleDataLoader.dia"
+  },
+  "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Utilities/CurrencyFormatter.swift": {
+    "dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/CurrencyFormatter.d",
+    "object": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/CurrencyFormatter.swift.o",
+    "swiftmodule": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/CurrencyFormatter~partial.swiftmodule",
+    "swift-dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/CurrencyFormatter.swiftdeps",
+    "diagnostics": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/CurrencyFormatter.dia"
+  },
+  "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Utilities/Formatters.swift": {
+    "dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/Formatters.d",
+    "object": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/Formatters.swift.o",
+    "swiftmodule": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/Formatters~partial.swiftmodule",
+    "swift-dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/Formatters.swiftdeps",
+    "diagnostics": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/Formatters.dia"
+  },
+  "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/AssistantView.swift": {
+    "dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/AssistantView.d",
+    "object": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/AssistantView.swift.o",
+    "swiftmodule": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/AssistantView~partial.swiftmodule",
+    "swift-dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/AssistantView.swiftdeps",
+    "diagnostics": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/AssistantView.dia"
+  },
+  "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/Components/SharedComponents.swift": {
+    "dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/SharedComponents.d",
+    "object": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/SharedComponents.swift.o",
+    "swiftmodule": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/SharedComponents~partial.swiftmodule",
+    "swift-dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/SharedComponents.swiftdeps",
+    "diagnostics": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/SharedComponents.dia"
+  },
+  "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/CustomersView.swift": {
+    "dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/CustomersView.d",
+    "object": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/CustomersView.swift.o",
+    "swiftmodule": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/CustomersView~partial.swiftmodule",
+    "swift-dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/CustomersView.swiftdeps",
+    "diagnostics": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/CustomersView.dia"
+  },
+  "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/DashboardView.swift": {
+    "dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/DashboardView.d",
+    "object": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/DashboardView.swift.o",
+    "swiftmodule": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/DashboardView~partial.swiftmodule",
+    "swift-dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/DashboardView.swiftdeps",
+    "diagnostics": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/DashboardView.dia"
+  },
+  "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/ExpensesView.swift": {
+    "dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/ExpensesView.d",
+    "object": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/ExpensesView.swift.o",
+    "swiftmodule": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/ExpensesView~partial.swiftmodule",
+    "swift-dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/ExpensesView.swiftdeps",
+    "diagnostics": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/ExpensesView.dia"
+  },
+  "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/ImportView.swift": {
+    "dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/ImportView.d",
+    "object": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/ImportView.swift.o",
+    "swiftmodule": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/ImportView~partial.swiftmodule",
+    "swift-dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/ImportView.swiftdeps",
+    "diagnostics": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/ImportView.dia"
+  },
+  "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/InventoryView.swift": {
+    "dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/InventoryView.d",
+    "object": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/InventoryView.swift.o",
+    "swiftmodule": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/InventoryView~partial.swiftmodule",
+    "swift-dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/InventoryView.swiftdeps",
+    "diagnostics": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/InventoryView.dia"
+  },
+  "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/MainView.swift": {
+    "dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/MainView.d",
+    "object": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/MainView.swift.o",
+    "swiftmodule": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/MainView~partial.swiftmodule",
+    "swift-dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/MainView.swiftdeps",
+    "diagnostics": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/MainView.dia"
+  },
+  "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/ReportsView.swift": {
+    "dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/ReportsView.d",
+    "object": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/ReportsView.swift.o",
+    "swiftmodule": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/ReportsView~partial.swiftmodule",
+    "swift-dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/ReportsView.swiftdeps",
+    "diagnostics": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/ReportsView.dia"
+  },
+  "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/DerivedSources/resource_bundle_accessor.swift": {
+    "dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/resource_bundle_accessor.d",
+    "object": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/resource_bundle_accessor.swift.o",
+    "swiftmodule": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/resource_bundle_accessor~partial.swiftmodule",
+    "swift-dependencies": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/resource_bundle_accessor.swiftdeps",
+    "diagnostics": "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/resource_bundle_accessor.dia"
+  }
+}

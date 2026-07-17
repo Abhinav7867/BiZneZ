@@ -1,0 +1,2776 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+    "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ_BiZneZ.bundle/customers.csv" : {
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Resources/customers.csv"
+        }
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ_BiZneZ.bundle/customers.csv"
+        }
+      ]
+    },
+    "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ_BiZneZ.bundle/expenses.csv" : {
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Resources/expenses.csv"
+        }
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ_BiZneZ.bundle/expenses.csv"
+        }
+      ]
+    },
+    "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ_BiZneZ.bundle/inventory.csv" : {
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Resources/inventory.csv"
+        }
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ_BiZneZ.bundle/inventory.csv"
+        }
+      ]
+    },
+    "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ_BiZneZ.bundle/purchases.csv" : {
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Resources/purchases.csv"
+        }
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ_BiZneZ.bundle/purchases.csv"
+        }
+      ]
+    },
+    "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ_BiZneZ.bundle/sales.csv" : {
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Resources/sales.csv"
+        }
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ_BiZneZ.bundle/sales.csv"
+        }
+      ]
+    },
+    "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation_ZIPFoundation.bundle/PrivacyInfo.xcprivacy" : {
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Resources/PrivacyInfo.xcprivacy"
+        }
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation_ZIPFoundation.bundle/PrivacyInfo.xcprivacy"
+        }
+      ]
+    }
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.BiZneZ-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/sources",
+      "importPath" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/BiZneZApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Models/BusinessAlert.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Models/Customer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Models/ExpenseRecord.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Models/Product.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Models/PurchaseRecord.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Models/SaleRecord.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Services/AIAssistant.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Services/AnalyticsService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Services/CSVImporter.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Services/InsightsEngine.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Services/SampleDataLoader.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Utilities/CurrencyFormatter.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Utilities/Formatters.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/AssistantView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/Components/SharedComponents.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/CustomersView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/DashboardView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/ExpensesView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/ImportView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/InventoryView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/MainView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/ReportsView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/DerivedSources/resource_bundle_accessor.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<BiZneZ-arm64-apple-macosx-debug.module-resources>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/Modules/CoreXLSX.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "BiZneZ",
+      "moduleOutputPath" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/Modules/BiZneZ.swiftmodule",
+      "objects" : [
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/BiZneZApp.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/BusinessAlert.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/Customer.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/ExpenseRecord.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/Product.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/PurchaseRecord.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/SaleRecord.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/AIAssistant.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/AnalyticsService.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/CSVImporter.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/InsightsEngine.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/SampleDataLoader.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/CurrencyFormatter.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/Formatters.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/AssistantView.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/SharedComponents.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/CustomersView.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/DashboardView.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/ExpensesView.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/ImportView.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/InventoryView.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/MainView.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/ReportsView.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/resource_bundle_accessor.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE",
+        "-module-cache-path",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "BiZneZ_main",
+        "-swift-version",
+        "5",
+        "-I",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-L",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-plugin-path",
+        "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "biznez"
+      ],
+      "outputFileMapPath" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/BiZneZApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/BusinessAlert.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/Customer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/ExpenseRecord.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/Product.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/PurchaseRecord.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/SaleRecord.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/AIAssistant.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/AnalyticsService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/CSVImporter.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/InsightsEngine.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/SampleDataLoader.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/CurrencyFormatter.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/Formatters.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/AssistantView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/SharedComponents.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/CustomersView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/DashboardView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/ExpensesView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/ImportView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/InventoryView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/MainView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/ReportsView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/resource_bundle_accessor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/Modules/BiZneZ.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/BiZneZApp.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Models/BusinessAlert.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Models/Customer.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Models/ExpenseRecord.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Models/Product.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Models/PurchaseRecord.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Models/SaleRecord.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Services/AIAssistant.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Services/AnalyticsService.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Services/CSVImporter.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Services/InsightsEngine.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Services/SampleDataLoader.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Utilities/CurrencyFormatter.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Utilities/Formatters.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/AssistantView.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/Components/SharedComponents.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/CustomersView.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/DashboardView.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/ExpensesView.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/ImportView.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/InventoryView.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/MainView.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/ReportsView.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/DerivedSources/resource_bundle_accessor.swift"
+      ],
+      "tempsPath" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.CoreXLSX-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/sources",
+      "importPath" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Comments.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Path.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Relationships.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/SharedStrings.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Styles.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Workbook.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Worksheet/Cell.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Worksheet/CellQueries.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Worksheet/CellReference.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Worksheet/ColumnReference.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Worksheet/Worksheet.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/XLSXFile.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/Modules/XMLCoder.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/Modules/ZIPFoundation.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "CoreXLSX",
+      "moduleOutputPath" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/Modules/CoreXLSX.swiftmodule",
+      "objects" : [
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/Comments.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/Path.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/Relationships.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/SharedStrings.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/Styles.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/Workbook.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/Cell.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/CellQueries.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/CellReference.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/ColumnReference.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/Worksheet.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/XLSXFile.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx10.13",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/include/CoreXLSX-Swift.h",
+        "-swift-version",
+        "5",
+        "-I",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-L",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-plugin-path",
+        "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-suppress-warnings"
+      ],
+      "outputFileMapPath" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/Comments.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/Path.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/Relationships.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/SharedStrings.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/Styles.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/Workbook.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/Cell.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/CellQueries.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/CellReference.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/ColumnReference.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/Worksheet.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/XLSXFile.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/Modules/CoreXLSX.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Comments.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Path.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Relationships.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/SharedStrings.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Styles.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Workbook.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Worksheet/Cell.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Worksheet/CellQueries.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Worksheet/CellReference.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Worksheet/ColumnReference.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Worksheet/Worksheet.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/XLSXFile.swift"
+      ],
+      "tempsPath" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.XMLCoder-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/sources",
+      "importPath" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Attribute.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/BoolBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/Box.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/ChoiceBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/DataBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/DateBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/DecimalBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/DoubleBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/FloatBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/IntBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/KeyedBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/NullBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/SharedBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/SingleKeyedBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/StringBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/UIntBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/URLBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/UnkeyedBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/ValueBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Element.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/ElementAndAttribute.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/ISO8601DateFormatter.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/KeyedStorage.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Metatypes.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/String+Extensions.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/XMLChoiceCodingKey.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/XMLCoderElement.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/XMLHeader.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/XMLKey.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/XMLStackParser.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Decoder/DecodingErrorExtension.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Decoder/DynamicNodeDecoding.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Decoder/SingleValueDecodingContainer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Decoder/XMLChoiceDecodingContainer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Decoder/XMLDecoder.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Decoder/XMLDecoderImplementation.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Decoder/XMLDecodingStorage.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Decoder/XMLKeyedDecodingContainer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Decoder/XMLUnkeyedDecodingContainer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/DynamicNodeEncoding.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/EncodingErrorExtension.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/SingleValueEncodingContainer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/XMLChoiceEncodingContainer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/XMLEncoder.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/XMLEncoderImplementation.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/XMLEncodingStorage.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/XMLKeyedEncodingContainer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/XMLReferencingEncoder.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/XMLUnkeyedEncodingContainer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "XMLCoder",
+      "moduleOutputPath" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/Modules/XMLCoder.swiftmodule",
+      "objects" : [
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/Attribute.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/BoolBox.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/Box.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/ChoiceBox.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/DataBox.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/DateBox.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/DecimalBox.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/DoubleBox.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/FloatBox.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/IntBox.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/KeyedBox.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/NullBox.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/SharedBox.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/SingleKeyedBox.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/StringBox.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/UIntBox.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/URLBox.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/UnkeyedBox.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/ValueBox.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/Element.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/ElementAndAttribute.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/ISO8601DateFormatter.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/KeyedStorage.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/Metatypes.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/String+Extensions.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLChoiceCodingKey.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLCoderElement.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLHeader.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLKey.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLStackParser.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/DecodingErrorExtension.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/DynamicNodeDecoding.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/SingleValueDecodingContainer.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLChoiceDecodingContainer.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLDecoder.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLDecoderImplementation.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLDecodingStorage.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLKeyedDecodingContainer.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLUnkeyedDecodingContainer.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/DynamicNodeEncoding.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/EncodingErrorExtension.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/SingleValueEncodingContainer.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLChoiceEncodingContainer.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLEncoder.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLEncoderImplementation.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLEncodingStorage.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLKeyedEncodingContainer.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLReferencingEncoder.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLUnkeyedEncodingContainer.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx10.13",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/include/XMLCoder-Swift.h",
+        "-swift-version",
+        "5",
+        "-I",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-L",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-plugin-path",
+        "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-suppress-warnings"
+      ],
+      "outputFileMapPath" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/Attribute.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/BoolBox.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/Box.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/ChoiceBox.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/DataBox.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/DateBox.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/DecimalBox.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/DoubleBox.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/FloatBox.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/IntBox.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/KeyedBox.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/NullBox.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/SharedBox.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/SingleKeyedBox.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/StringBox.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/UIntBox.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/URLBox.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/UnkeyedBox.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/ValueBox.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/Element.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/ElementAndAttribute.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/ISO8601DateFormatter.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/KeyedStorage.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/Metatypes.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/String+Extensions.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLChoiceCodingKey.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLCoderElement.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLHeader.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLKey.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLStackParser.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/DecodingErrorExtension.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/DynamicNodeDecoding.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/SingleValueDecodingContainer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLChoiceDecodingContainer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLDecoder.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLDecoderImplementation.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLDecodingStorage.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLKeyedDecodingContainer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLUnkeyedDecodingContainer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/DynamicNodeEncoding.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/EncodingErrorExtension.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/SingleValueEncodingContainer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLChoiceEncodingContainer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLEncoder.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLEncoderImplementation.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLEncodingStorage.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLKeyedEncodingContainer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLReferencingEncoder.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLUnkeyedEncodingContainer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/Modules/XMLCoder.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Attribute.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/BoolBox.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/Box.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/ChoiceBox.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/DataBox.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/DateBox.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/DecimalBox.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/DoubleBox.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/FloatBox.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/IntBox.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/KeyedBox.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/NullBox.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/SharedBox.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/SingleKeyedBox.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/StringBox.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/UIntBox.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/URLBox.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/UnkeyedBox.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/ValueBox.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Element.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/ElementAndAttribute.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/ISO8601DateFormatter.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/KeyedStorage.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Metatypes.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/String+Extensions.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/XMLChoiceCodingKey.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/XMLCoderElement.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/XMLHeader.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/XMLKey.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/XMLStackParser.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Decoder/DecodingErrorExtension.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Decoder/DynamicNodeDecoding.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Decoder/SingleValueDecodingContainer.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Decoder/XMLChoiceDecodingContainer.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Decoder/XMLDecoder.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Decoder/XMLDecoderImplementation.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Decoder/XMLDecodingStorage.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Decoder/XMLKeyedDecodingContainer.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Decoder/XMLUnkeyedDecodingContainer.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/DynamicNodeEncoding.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/EncodingErrorExtension.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/SingleValueEncodingContainer.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/XMLChoiceEncodingContainer.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/XMLEncoder.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/XMLEncoderImplementation.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/XMLEncodingStorage.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/XMLKeyedEncodingContainer.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/XMLReferencingEncoder.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/XMLUnkeyedEncodingContainer.swift"
+      ],
+      "tempsPath" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.ZIPFoundation-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/sources",
+      "importPath" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+BackingConfiguration.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+Deprecated.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+Helpers.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+MemoryFile.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+Progress.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+Reading.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+ReadingDeprecated.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+Writing.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+WritingDeprecated.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+ZIP64.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Data+Compression.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Data+CompressionDeprecated.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Data+Serialization.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Date+ZIP.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Entry+Serialization.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Entry+ZIP64.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Entry.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/FileManager+ZIP.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/FileManager+ZIPDeprecated.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/URL+ZIP.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/DerivedSources/resource_bundle_accessor.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<ZIPFoundation-arm64-apple-macosx-debug.module-resources>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "ZIPFoundation",
+      "moduleOutputPath" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/Modules/ZIPFoundation.swiftmodule",
+      "objects" : [
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Archive+BackingConfiguration.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Archive+Deprecated.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Archive+Helpers.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Archive+MemoryFile.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Archive+Progress.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Archive+Reading.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Archive+ReadingDeprecated.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Archive+Writing.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Archive+WritingDeprecated.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Archive+ZIP64.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Archive.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Data+Compression.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Data+CompressionDeprecated.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Data+Serialization.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Date+ZIP.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Entry+Serialization.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Entry+ZIP64.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Entry.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/FileManager+ZIP.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/FileManager+ZIPDeprecated.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/URL+ZIP.swift.o",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/resource_bundle_accessor.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx10.13",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE",
+        "-module-cache-path",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/include/ZIPFoundation-Swift.h",
+        "-swift-version",
+        "5",
+        "-I",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-L",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-plugin-path",
+        "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-suppress-warnings",
+        "-package-name",
+        "zipfoundation"
+      ],
+      "outputFileMapPath" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Archive+BackingConfiguration.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Archive+Deprecated.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Archive+Helpers.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Archive+MemoryFile.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Archive+Progress.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Archive+Reading.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Archive+ReadingDeprecated.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Archive+Writing.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Archive+WritingDeprecated.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Archive+ZIP64.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Archive.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Data+Compression.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Data+CompressionDeprecated.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Data+Serialization.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Date+ZIP.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Entry+Serialization.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Entry+ZIP64.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Entry.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/FileManager+ZIP.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/FileManager+ZIPDeprecated.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/URL+ZIP.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/resource_bundle_accessor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/Modules/ZIPFoundation.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+BackingConfiguration.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+Deprecated.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+Helpers.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+MemoryFile.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+Progress.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+Reading.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+ReadingDeprecated.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+Writing.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+WritingDeprecated.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+ZIP64.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Data+Compression.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Data+CompressionDeprecated.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Data+Serialization.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Date+ZIP.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Entry+Serialization.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Entry+ZIP64.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Entry.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/FileManager+ZIP.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/FileManager+ZIPDeprecated.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/URL+ZIP.swift",
+        "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/DerivedSources/resource_bundle_accessor.swift"
+      ],
+      "tempsPath" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "BiZneZ" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "BiZneZ",
+      "-package-name",
+      "biznez",
+      "-c",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/BiZneZApp.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Models/BusinessAlert.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Models/Customer.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Models/ExpenseRecord.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Models/Product.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Models/PurchaseRecord.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Models/SaleRecord.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Services/AIAssistant.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Services/AnalyticsService.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Services/CSVImporter.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Services/InsightsEngine.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Services/SampleDataLoader.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Utilities/CurrencyFormatter.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Utilities/Formatters.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/AssistantView.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/Components/SharedComponents.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/CustomersView.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/DashboardView.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/ExpensesView.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/ImportView.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/InventoryView.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/MainView.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/ReportsView.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/DerivedSources/resource_bundle_accessor.swift",
+      "-I",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE",
+      "-module-cache-path",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "BiZneZ_main",
+      "-swift-version",
+      "5",
+      "-I",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-L",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-plugin-path",
+      "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "biznez",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ],
+    "CoreXLSX" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "CoreXLSX",
+      "-c",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Comments.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Path.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Relationships.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/SharedStrings.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Styles.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Workbook.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Worksheet/Cell.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Worksheet/CellQueries.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Worksheet/CellReference.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Worksheet/ColumnReference.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Worksheet/Worksheet.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/XLSXFile.swift",
+      "-I",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx10.13",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/include/CoreXLSX-Swift.h",
+      "-swift-version",
+      "5",
+      "-I",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-L",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-plugin-path",
+      "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-suppress-warnings",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ],
+    "XMLCoder" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "XMLCoder",
+      "-c",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Attribute.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/BoolBox.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/Box.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/ChoiceBox.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/DataBox.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/DateBox.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/DecimalBox.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/DoubleBox.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/FloatBox.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/IntBox.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/KeyedBox.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/NullBox.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/SharedBox.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/SingleKeyedBox.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/StringBox.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/UIntBox.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/URLBox.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/UnkeyedBox.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/ValueBox.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Element.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/ElementAndAttribute.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/ISO8601DateFormatter.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/KeyedStorage.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Metatypes.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/String+Extensions.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/XMLChoiceCodingKey.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/XMLCoderElement.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/XMLHeader.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/XMLKey.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/XMLStackParser.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Decoder/DecodingErrorExtension.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Decoder/DynamicNodeDecoding.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Decoder/SingleValueDecodingContainer.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Decoder/XMLChoiceDecodingContainer.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Decoder/XMLDecoder.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Decoder/XMLDecoderImplementation.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Decoder/XMLDecodingStorage.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Decoder/XMLKeyedDecodingContainer.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Decoder/XMLUnkeyedDecodingContainer.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/DynamicNodeEncoding.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/EncodingErrorExtension.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/SingleValueEncodingContainer.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/XMLChoiceEncodingContainer.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/XMLEncoder.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/XMLEncoderImplementation.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/XMLEncodingStorage.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/XMLKeyedEncodingContainer.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/XMLReferencingEncoder.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/XMLUnkeyedEncodingContainer.swift",
+      "-I",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx10.13",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/include/XMLCoder-Swift.h",
+      "-swift-version",
+      "5",
+      "-I",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-L",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-plugin-path",
+      "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-suppress-warnings",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ],
+    "ZIPFoundation" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "ZIPFoundation",
+      "-package-name",
+      "zipfoundation",
+      "-c",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+BackingConfiguration.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+Deprecated.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+Helpers.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+MemoryFile.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+Progress.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+Reading.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+ReadingDeprecated.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+Writing.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+WritingDeprecated.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+ZIP64.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Data+Compression.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Data+CompressionDeprecated.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Data+Serialization.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Date+ZIP.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Entry+Serialization.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Entry+ZIP64.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Entry.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/FileManager+ZIP.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/FileManager+ZIPDeprecated.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/URL+ZIP.swift",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/DerivedSources/resource_bundle_accessor.swift",
+      "-I",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx10.13",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE",
+      "-module-cache-path",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/include/ZIPFoundation-Swift.h",
+      "-swift-version",
+      "5",
+      "-I",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-L",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-plugin-path",
+      "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-suppress-warnings",
+      "-package-name",
+      "zipfoundation",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "BiZneZ" : [
+      "CoreXLSX",
+      "ZIPFoundation",
+      "XMLCoder"
+    ],
+    "CoreXLSX" : [
+      "ZIPFoundation",
+      "XMLCoder"
+    ],
+    "XMLCoder" : [
+
+    ],
+    "ZIPFoundation" : [
+
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ-entitlement.plist" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<entitlement-plist>"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<com.apple.security.get-task-allow>"
+        }
+      ],
+      "outputFilePath" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ-entitlement.plist"
+    },
+    "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/BiZneZApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Models/BusinessAlert.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Models/Customer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Models/ExpenseRecord.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Models/Product.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Models/PurchaseRecord.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Models/SaleRecord.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Services/AIAssistant.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Services/AnalyticsService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Services/CSVImporter.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Services/InsightsEngine.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Services/SampleDataLoader.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Utilities/CurrencyFormatter.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Utilities/Formatters.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/AssistantView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/Components/SharedComponents.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/CustomersView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/DashboardView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/ExpensesView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/ImportView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/InventoryView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/MainView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/Sources/BiZneZ/Views/ReportsView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/DerivedSources/resource_bundle_accessor.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/sources"
+    },
+    "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/AIAssistant.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/AnalyticsService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/AssistantView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/BiZneZApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/BusinessAlert.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/CSVImporter.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/CurrencyFormatter.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/Customer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/CustomersView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/DashboardView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/ExpenseRecord.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/ExpensesView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/Formatters.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/ImportView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/InsightsEngine.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/InventoryView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/MainView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/Product.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/PurchaseRecord.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/ReportsView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/SaleRecord.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/SampleDataLoader.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/SharedComponents.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.build/resource_bundle_accessor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/Cell.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/CellQueries.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/CellReference.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/ColumnReference.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/Comments.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/Path.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/Relationships.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/SharedStrings.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/Styles.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/Workbook.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/Worksheet.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/XLSXFile.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/Attribute.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/BoolBox.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/Box.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/ChoiceBox.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/DataBox.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/DateBox.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/DecimalBox.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/DecodingErrorExtension.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/DoubleBox.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/DynamicNodeDecoding.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/DynamicNodeEncoding.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/Element.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/ElementAndAttribute.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/EncodingErrorExtension.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/FloatBox.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/ISO8601DateFormatter.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/IntBox.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/KeyedBox.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/KeyedStorage.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/Metatypes.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/NullBox.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/SharedBox.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/SingleKeyedBox.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/SingleValueDecodingContainer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/SingleValueEncodingContainer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/String+Extensions.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/StringBox.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/UIntBox.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/URLBox.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/UnkeyedBox.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/ValueBox.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLChoiceCodingKey.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLChoiceDecodingContainer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLChoiceEncodingContainer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLCoderElement.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLDecoder.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLDecoderImplementation.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLDecodingStorage.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLEncoder.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLEncoderImplementation.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLEncodingStorage.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLHeader.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLKey.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLKeyedDecodingContainer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLKeyedEncodingContainer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLReferencingEncoder.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLStackParser.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLUnkeyedDecodingContainer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/XMLUnkeyedEncodingContainer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Archive+BackingConfiguration.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Archive+Deprecated.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Archive+Helpers.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Archive+MemoryFile.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Archive+Progress.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Archive+Reading.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Archive+ReadingDeprecated.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Archive+Writing.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Archive+WritingDeprecated.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Archive+ZIP64.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Archive.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Data+Compression.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Data+CompressionDeprecated.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Data+Serialization.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Date+ZIP.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Entry+Serialization.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Entry+ZIP64.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/Entry.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/FileManager+ZIP.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/FileManager+ZIPDeprecated.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/URL+ZIP.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/resource_bundle_accessor.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/BiZneZ.product/Objects.LinkFileList"
+    },
+    "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Comments.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Path.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Relationships.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/SharedStrings.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Styles.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Workbook.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Worksheet/Cell.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Worksheet/CellQueries.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Worksheet/CellReference.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Worksheet/ColumnReference.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/Worksheet/Worksheet.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/CoreXLSX/Sources/CoreXLSX/XLSXFile.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/CoreXLSX.build/sources"
+    },
+    "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Attribute.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/BoolBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/Box.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/ChoiceBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/DataBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/DateBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/DecimalBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/DoubleBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/FloatBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/IntBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/KeyedBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/NullBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/SharedBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/SingleKeyedBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/StringBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/UIntBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/URLBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/UnkeyedBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Box/ValueBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Element.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/ElementAndAttribute.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/ISO8601DateFormatter.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/KeyedStorage.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/Metatypes.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/String+Extensions.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/XMLChoiceCodingKey.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/XMLCoderElement.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/XMLHeader.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/XMLKey.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Auxiliaries/XMLStackParser.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Decoder/DecodingErrorExtension.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Decoder/DynamicNodeDecoding.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Decoder/SingleValueDecodingContainer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Decoder/XMLChoiceDecodingContainer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Decoder/XMLDecoder.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Decoder/XMLDecoderImplementation.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Decoder/XMLDecodingStorage.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Decoder/XMLKeyedDecodingContainer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Decoder/XMLUnkeyedDecodingContainer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/DynamicNodeEncoding.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/EncodingErrorExtension.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/SingleValueEncodingContainer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/XMLChoiceEncodingContainer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/XMLEncoder.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/XMLEncoderImplementation.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/XMLEncodingStorage.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/XMLKeyedEncodingContainer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/XMLReferencingEncoder.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/XMLCoder/Sources/XMLCoder/Encoder/XMLUnkeyedEncodingContainer.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/XMLCoder.build/sources"
+    },
+    "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+BackingConfiguration.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+Deprecated.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+Helpers.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+MemoryFile.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+Progress.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+Reading.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+ReadingDeprecated.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+Writing.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+WritingDeprecated.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive+ZIP64.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Archive.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Data+Compression.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Data+CompressionDeprecated.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Data+Serialization.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Date+ZIP.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Entry+Serialization.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Entry+ZIP64.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/Entry.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/FileManager+ZIP.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/FileManager+ZIPDeprecated.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/checkouts/ZIPFoundation/Sources/ZIPFoundation/URL+ZIP.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/DerivedSources/resource_bundle_accessor.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/ZIPFoundation.build/sources"
+    },
+    "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/abhinavjha/Desktop/Codes/BiZneZ/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+    }
+  }
+}

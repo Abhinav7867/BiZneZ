@@ -1,0 +1,7 @@
+product,current_stock,minimum_stock,unit_cost,selling_price
+Product Alpha,45,50,620,850
+Product Beta,120,80,890,1200
+Product Gamma,8,25,310,450
+Product Delta,65,40,1650,2100
+Product Epsilon,15,30,540,780
+Product Zeta,5,10,2800,3200
